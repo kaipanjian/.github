@@ -46,6 +46,26 @@
 
 ---
 
+## 实景功能演示 · Live Showcase
+
+<div align="center">
+
+| 🌐 [开盘见 · 看盘工作台（点击体验 ↗）](https://kaipanjian.cn) | 🔥 [开盘见 · 主线雷达热力（点击体验 ↗）](https://kaipanjian.cn) |
+| :---: | :---: |
+| <a href="https://kaipanjian.cn"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/kaipanjian-dashboard.png" alt="开盘见看盘工作台实景" width="460" /></a> | <a href="https://kaipanjian.cn"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/kaipanjian-heatmap.png" alt="开盘见主线雷达实景" width="460" /></a> |
+| 情绪温度、AI 每日盘评、核心指数与资金生态一屏总览 | 465 条主线强弱排序、5 日走势与核心共振龙头股下钻 |
+
+<br/>
+
+| ⚡ [`pine-script-js` 浏览器在线回测演练场（免登录直接试玩 ↗）](https://kaipanjian.github.io/pine-script-js/) | 🦀 [`tdxproto` 纯 Rust 7709 协议实盘演示（26 个命令 ↗）](https://github.com/kaipanjian/tdxproto) |
+| :---: | :---: |
+| <a href="https://kaipanjian.github.io/pine-script-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/pine-playground-demo.png" alt="pine-script-js 在线回测演练场" width="460" /></a> | <a href="https://github.com/kaipanjian/tdxproto"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/tdxproto-demo.gif" alt="tdxproto 纯 Rust 实盘演示" width="460" /></a> |
+| 3ms 级纯浏览器 Pine v6 编译回测 · K 线买卖点与净值对比 | 87 项单测/属性测试全绿 · 直连 7709 拉取实时五档与 K 线 |
+
+</div>
+
+---
+
 ## 交流群与赞助支持
 
 欢迎加入 **开盘见量化交流群** 一起交流 A 股量化开发、行情协议、Pine 策略回测与产品建议；如果我们的开源项目帮你省下了开发时间，也欢迎请作者喝杯咖啡 ☕，你的支持会直接加速更多底层引擎（威科夫、筹码分布、K 线训练器等）的开源发布！
