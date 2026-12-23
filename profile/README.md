@@ -37,8 +37,8 @@
 
 | 项目 | 定位 | 核心亮点 | 状态 |
 | --- | --- | --- | --- |
-| **`tdxproto`** | 纯 Rust 通达信 7709 行情协议库 | `#![forbid(unsafe_code)]`、无异步运行时重依赖、覆盖 26 个 7709 二进制命令（快照/K线/分时/逐笔/竞价/资金流/退市K线） | 即将上线 |
-| **`pine-script-js`** | 浏览器端 Pine Script v6 回测引擎 | 纯 JS 零依赖 AST 编译与策略回测、内置买卖点渲染与 AI 策略生成提示词模板 | 筹备中 |
+| **[`tdxproto`](https://github.com/kaipanjian/tdxproto)** | 纯 Rust 通达信 7709 行情协议库 | `#![forbid(unsafe_code)]`、4 轻量依赖、覆盖 26 个 7709 二进制命令（快照/K线/分时/逐笔/竞价/资金流/退市K线） | ✅ 已开源 |
+| **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 浏览器端 Pine Script v6 回测引擎 | 零依赖纯 JS AST 编译与因果回测、内置买卖点渲染与 AI 策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
 | **`wyckoff-chip-js`** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、Canvas 明暗主题渲染、150 档筹码分布计算 | 筹备中 |
 | **`kline-blind-trainer`** | A 股 K 线双盲实战训练器 | 真实 A 股 T+1 / 涨跌停 / 分精度手续费撮合、分仓推演与净值复盘 | 规划中 |
 
