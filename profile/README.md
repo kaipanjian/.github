@@ -20,6 +20,8 @@
 [![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-kaipanjian.cn-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kaipanjian.cn)
 [![功能总览](https://img.shields.io/badge/%E5%8A%9F%E8%83%BD%E6%80%BB%E8%A7%88-Features-2563EB?style=for-the-badge)](https://kaipanjian.cn/features)
 [![客户端下载](https://img.shields.io/badge/%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8B%E8%BD%BD-Download-059669?style=for-the-badge)](https://kaipanjian.cn/download)
+[![微信交流群](https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E4%BA%A4%E6%B5%81%E7%BE%A4-%E5%BC%80%E7%9B%98%E8%A7%81%E9%87%8F%E5%8C%96-07C160?style=for-the-badge&logo=wechat&logoColor=white)](#交流群与赞助支持)
+[![赞赏支持](https://img.shields.io/badge/%E8%B5%9E%E8%B5%8F%E6%94%AF%E6%8C%81-Sponsor-F59E0B?style=for-the-badge)](#交流群与赞助支持)
 
 </div>
 
@@ -41,6 +43,21 @@
 | **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 浏览器端 Pine Script v6 回测引擎 | 零依赖纯 JS AST 编译与因果回测、内置买卖点渲染与 AI 策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
 | **`wyckoff-chip-js`** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、Canvas 明暗主题渲染、150 档筹码分布计算 | 筹备中 |
 | **`kline-blind-trainer`** | A 股 K 线双盲实战训练器 | 真实 A 股 T+1 / 涨跌停 / 分精度手续费撮合、分仓推演与净值复盘 | 规划中 |
+
+---
+
+## 交流群与赞助支持
+
+欢迎加入 **开盘见量化交流群** 一起交流 A 股量化开发、行情协议、Pine 策略回测与产品建议；如果我们的开源项目帮你省下了开发时间，也欢迎请作者喝杯咖啡 ☕，你的支持会直接加速更多底层引擎（威科夫、筹码分布、K 线训练器等）的开源发布！
+
+<div align="center">
+
+| 💬 微信交流群 · 开盘见量化交流群 | 💚 微信赞赏支持 | 💙 支付宝赞赏支持 |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/wechat-group.png" alt="开盘见量化交流群二维码" width="210" /> | <img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/sponsor-wechat.jpg" alt="微信赞赏支持" width="210" /> | <img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/sponsor-alipay.jpg" alt="支付宝赞赏支持" width="210" /> |
+| 扫码进群交流技术与策略<br/><sub>若群码过期，请提 Issue 或访问 [kaipanjian.cn](https://kaipanjian.cn)</sub> | 微信扫码请作者喝杯咖啡 ☕<br/><sub>感谢支持开源社区持续维护</sub> | 支付宝扫码请作者喝杯咖啡 ☕<br/><sub>感谢支持开源社区持续维护</sub> |
+
+</div>
 
 ---
 
