@@ -39,7 +39,7 @@
 
 | 项目 | 定位 | 核心亮点 | 状态 |
 | --- | --- | --- | --- |
-| **[`orderflow-a-share-js`](https://github.com/kaipanjian/orderflow-a-share-js)** | A 股订单流 Web 基础引擎 & 足迹图 | 纯 JS 零依赖 HTML5 Canvas 三档缩放足迹图、分时 3 秒大单球、20 日除权前复权筹码聚合与收盘五档复盘 · **[在线演练场 ↗](https://kaipanjian.github.io/orderflow-a-share-js/)** | ✅ 已开源 |
+| **[`orderflow-a-share-js`](https://github.com/kaipanjian/orderflow-a-share-js)** | A 股订单流足迹图 & 筹码可视化引擎 | 纯 JS 零依赖 HTML5 Canvas 三档缩放足迹图、分时 3 秒大单球、20 日除权前复权筹码聚合与收盘五档复盘 · **[在线演练场 ↗](https://kaipanjian.github.io/orderflow-a-share-js/)** | ✅ 已开源 |
 | **[`wyckoff-chip-js`](https://github.com/kaipanjian/wyckoff-chip-js)** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、4 只真实 A 股前复权演示、150 档 CYQ 筹码峰 · **[在线演练场 ↗](https://kaipanjian.github.io/wyckoff-chip-js/)** | ✅ 已开源 |
 | **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 免费开源 Pine Script v6 回测引擎 | 纯 JS 零依赖浏览器免登录运行、K 线买卖点渲染与 AI 写策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
 | **`kline-blind-trainer`** | A 股 K 线双盲实战训练器 | 真实 A 股 T+1 / 涨跌停 / 分精度手续费撮合、分仓推演与净值复盘 | 规划中 |
@@ -91,10 +91,10 @@
 ## 如果你想直接使用完整版产品
 
 开源仓库聚焦于**可独立复用的纯前端量化算法与可视化组件**（不包含实时全市场行情服务与盘中主线扫描）。  
-如果你希望开箱即用完整的 A 股看盘、全市场 5,000+ 只实时/20 日订单流 V4.6 增强版与复盘体验，欢迎直接访问 **[开盘见官网 (kaipanjian.cn)](https://kaipanjian.cn)**：
+如果你希望开箱即用完整的 A 股看盘、全市场 5,000+ 只实时/20 日订单流云端数据与复盘体验，欢迎直接访问 **[开盘见官网 (kaipanjian.cn)](https://kaipanjian.cn)**：
 
 - **看盘工作台 & 主线热力**：大盘指数、主力资金、板块轮动、主线扩散与核心共振同屏对照
-- **全市场订单流 V4.6**：693 万笔真实 3 秒逐笔样本外盲测打磨的承接/破位绿球分层、防追高位置校准与 20 日除权前复权筹码峰
+- **全市场 5,000+ 股实时订单流**：云端持续归档 20 日 3 秒逐笔、自动除权前复权筹码峰与实时五档盘口联动
 - **市场情绪 & 连板梯队**：按交易日归档的盘中情绪综述、涨跌停生态与高度复盘
 - **分时回放舱 & K 线实战营**：按分钟轴重放历史行情切换，10 万模拟资金练盘感
 
