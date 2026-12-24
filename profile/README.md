@@ -11,9 +11,9 @@
 <br/>
 <br/>
 
-**A 股量化策略回测引擎 · 威科夫与筹码可视化 · 交易工具开源社区**
+**A 股订单流足迹引擎 · 量化策略回测 · 威科夫与筹码可视化开源社区**
 
-*Open-source China A-share quant tools: TradingView Pine Script v6 browser backtesting engine, zero-lookahead Wyckoff & CYQ Chip Distribution engine by KaiPanJian (开盘见).*
+*Open-source China A-share quant tools: Order Flow Footprint & Split Volume Profile Web engine, TradingView Pine Script v6 browser backtesting engine, and zero-lookahead Wyckoff & CYQ Chip Distribution engine by KaiPanJian (开盘见).*
 
 <br/>
 
@@ -29,9 +29,9 @@
 
 ## 关于开盘见 · About KaiPanJian
 
-**开盘见（KaiPanJian）** 是一个面向 A 股实战与量化研究的**多端协同看盘工作台**，把指数、主线热力、市场情绪、连板梯队、席位雷达、策略实验室、AI 模拟账本、分时回放舱与 K 线实战营收敛到同一条「盘前 — 盘中 — 盘后」工作流中。
+**开盘见（KaiPanJian）** 是一个面向 A 股实战与量化研究的**多端协同看盘工作台**，把指数、主线热力、市场情绪、连板梯队、席位雷达、订单流足迹、策略实验室、AI 模拟账本、分时回放舱与 K 线实战营收敛到同一条「盘前 — 盘中 — 盘后」工作流中。
 
-在这里，我们把工程实践中沉淀下来的**纯前端量化引擎、零未来函数结构分析与可视化工具**以真开源方式回馈社区——零黑盒、零依赖、开箱即用。
+在这里，我们把工程实践中沉淀下来的**纯前端量化引擎、零未来函数结构分析与微观可视化工具**以真开源方式回馈社区——零黑盒、零依赖、开箱即用。
 
 ---
 
@@ -39,8 +39,9 @@
 
 | 项目 | 定位 | 核心亮点 | 状态 |
 | --- | --- | --- | --- |
+| **[`orderflow-a-share-js`](https://github.com/kaipanjian/orderflow-a-share-js)** | A 股订单流 Web 基础引擎 & 足迹图 | 纯 JS 零依赖 HTML5 Canvas 三档缩放足迹图、分时 3 秒大单球、20 日除权前复权筹码聚合与收盘五档复盘 · **[在线演练场 ↗](https://kaipanjian.github.io/orderflow-a-share-js/)** | ✅ 已开源 |
+| **[`wyckoff-chip-js`](https://github.com/kaipanjian/wyckoff-chip-js)** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、4 只真实 A 股前复权演示、150 档 CYQ 筹码峰 · **[在线演练场 ↗](https://kaipanjian.github.io/wyckoff-chip-js/)** | ✅ 已开源 |
 | **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 免费开源 Pine Script v6 回测引擎 | 纯 JS 零依赖浏览器免登录运行、K 线买卖点渲染与 AI 写策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
-| **[`wyckoff-chip-js`](https://github.com/kaipanjian/wyckoff-chip-js)** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、Canvas 双主题叠加渲染、150 档 CYQ 筹码峰 · **[在线演练场 ↗](https://kaipanjian.github.io/wyckoff-chip-js/)** | ✅ 已开源 |
 | **`kline-blind-trainer`** | A 股 K 线双盲实战训练器 | 真实 A 股 T+1 / 涨跌停 / 分精度手续费撮合、分仓推演与净值复盘 | 规划中 |
 
 ---
@@ -48,6 +49,13 @@
 ## 实景功能演示 · Live Showcase
 
 <div align="center">
+
+| 🔥 [`orderflow-a-share-js` A 股订单流 Web 演练场（真实 5 日 3 秒逐笔 ↗）](https://kaipanjian.github.io/orderflow-a-share-js/) |
+| :---: |
+| <a href="https://kaipanjian.github.io/orderflow-a-share-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/orderflow-playground-demo.png" alt="orderflow-a-share-js A股订单流足迹演练场" width="800" /></a> |
+| 纯浏览器 HTML5 Canvas 三档无级缩放（宏观气泡 → 中观剖面 → 微观 Bid\|Ask 足迹）· 20 日除权前复权筹码聚合 · 收盘五档复盘 |
+
+<br/>
 
 | 🌐 [开盘见 · 看盘工作台（点击体验 ↗）](https://kaipanjian.cn) | 🔥 [开盘见 · 主线雷达热力（点击体验 ↗）](https://kaipanjian.cn) |
 | :---: | :---: |
@@ -67,7 +75,7 @@
 
 ## 交流群与赞助支持
 
-欢迎加入 **开盘见量化交流群** 一起交流 A 股量化开发、威科夫与筹码结构、Pine 策略回测与产品建议；如果我们的开源项目帮你省下了开发时间，也欢迎请作者喝杯咖啡 ☕，你的支持会直接加速更多底层引擎的开源发布！
+欢迎加入 **开盘见量化交流群** 一起交流 A 股订单流微观结构、威科夫与筹码分析、Pine 策略回测与产品建议；如果我们的开源项目帮你省下了开发时间，也欢迎请作者喝杯咖啡 ☕，你的支持会直接加速更多底层引擎的开源发布！
 
 <div align="center">
 
@@ -83,12 +91,12 @@
 ## 如果你想直接使用完整版产品
 
 开源仓库聚焦于**可独立复用的纯前端量化算法与可视化组件**（不包含实时全市场行情服务与盘中主线扫描）。  
-如果你希望开箱即用完整的 A 股看盘与复盘体验，欢迎直接访问 **[开盘见官网 (kaipanjian.cn)](https://kaipanjian.cn)**：
+如果你希望开箱即用完整的 A 股看盘、全市场 5,000+ 只实时/20 日订单流 V4.6 增强版与复盘体验，欢迎直接访问 **[开盘见官网 (kaipanjian.cn)](https://kaipanjian.cn)**：
 
 - **看盘工作台 & 主线热力**：大盘指数、主力资金、板块轮动、主线扩散与核心共振同屏对照
+- **全市场订单流 V4.6**：693 万笔真实 3 秒逐笔样本外盲测打磨的承接/破位绿球分层、防追高位置校准与 20 日除权前复权筹码峰
 - **市场情绪 & 连板梯队**：按交易日归档的盘中情绪综述、涨跌停生态与高度复盘
 - **分时回放舱 & K 线实战营**：按分钟轴重放历史行情切换，10 万模拟资金练盘感
-- **桌面 Web & 移动客户端协同**：浏览器即开即用，也可下载桌面 / Android 客户端随时盯盘
 
 ---
 
