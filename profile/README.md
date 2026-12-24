@@ -11,9 +11,9 @@
 <br/>
 <br/>
 
-**A 股免费实时行情数据源 · 量化策略回测引擎 · 交易工具开源社区**
+**A 股量化策略回测引擎 · 威科夫与筹码可视化 · 交易工具开源社区**
 
-*Free China A-share stock market data API, TradingView Pine Script v6 backtesting engine, and open-source quant tools by KaiPanJian (开盘见).*
+*Open-source China A-share quant tools: TradingView Pine Script v6 browser backtesting engine, zero-lookahead Wyckoff & CYQ Chip Distribution engine by KaiPanJian (开盘见).*
 
 <br/>
 
@@ -31,7 +31,7 @@
 
 **开盘见（KaiPanJian）** 是一个面向 A 股实战与量化研究的**多端协同看盘工作台**，把指数、主线热力、市场情绪、连板梯队、席位雷达、策略实验室、AI 模拟账本、分时回放舱与 K 线实战营收敛到同一条「盘前 — 盘中 — 盘后」工作流中。
 
-在这里，我们把工程实践中沉淀下来的**通用底层协议库、纯前端量化引擎与可视化工具**以真开源方式回馈社区——零黑盒、零阉割、开箱即用。
+在这里，我们把工程实践中沉淀下来的**纯前端量化引擎、零未来函数结构分析与可视化工具**以真开源方式回馈社区——零黑盒、零依赖、开箱即用。
 
 ---
 
@@ -39,7 +39,6 @@
 
 | 项目 | 定位 | 核心亮点 | 状态 |
 | --- | --- | --- | --- |
-| **[`tdxproto`](https://github.com/kaipanjian/tdxproto)** | A 股免费实时行情数据源（纯 Rust） | 免 Token / 免注册直连 7709 行情，支持五档快照/K线/分时/逐笔/竞价/资金流/F10（Rust 版 `pytdx`/`mootdx`，零 `unsafe`） | ✅ 已开源 |
 | **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 免费开源 Pine Script v6 回测引擎 | 纯 JS 零依赖浏览器免登录运行、K 线买卖点渲染与 AI 写策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
 | **[`wyckoff-chip-js`](https://github.com/kaipanjian/wyckoff-chip-js)** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、Canvas 双主题叠加渲染、150 档 CYQ 筹码峰 · **[在线演练场 ↗](https://kaipanjian.github.io/wyckoff-chip-js/)** | ✅ 已开源 |
 | **`kline-blind-trainer`** | A 股 K 线双盲实战训练器 | 真实 A 股 T+1 / 涨跌停 / 分精度手续费撮合、分仓推演与净值复盘 | 规划中 |
@@ -57,17 +56,10 @@
 
 <br/>
 
-| ⚡ [`pine-script-js` 浏览器在线回测演练场（免登录直接试玩 ↗）](https://kaipanjian.github.io/pine-script-js/) | 🦀 [`tdxproto` 纯 Rust 7709 协议实盘演示（26 个命令 ↗）](https://github.com/kaipanjian/tdxproto) |
+| ⚡ [`pine-script-js` 浏览器在线回测演练场（免登录直接试玩 ↗）](https://kaipanjian.github.io/pine-script-js/) | 📊 [`wyckoff-chip-js` 无未来函数威科夫 + 150 档筹码演练场（点击试玩 ↗）](https://kaipanjian.github.io/wyckoff-chip-js/) |
 | :---: | :---: |
-| <a href="https://kaipanjian.github.io/pine-script-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/pine-playground-demo.png" alt="pine-script-js 在线回测演练场" width="460" /></a> | <a href="https://github.com/kaipanjian/tdxproto"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/tdxproto-demo.gif" alt="tdxproto 纯 Rust 实盘演示" width="460" /></a> |
-| 3ms 级纯浏览器 Pine v6 编译回测 · K 线买卖点与净值对比 | 87 项单测/属性测试全绿 · 直连 7709 拉取实时五档与 K 线 |
-
-<br/>
-
-| 📊 [`wyckoff-chip-js` 无未来函数威科夫 + 150 档筹码在线演练场（支持逐日回放验证 ↗）](https://kaipanjian.github.io/wyckoff-chip-js/) |
-| :---: |
-| <a href="https://kaipanjian.github.io/wyckoff-chip-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/wyckoff-playground-demo.png" alt="wyckoff-chip-js 威科夫与筹码分布演练场" width="760" /></a> |
-| 严格因果无未来函数 · 自动标注 TR / Spring / SOS / UTAD / SOW 与阶段 A–E · 右侧实时联动 150 档 CYQ 筹码峰 |
+| <a href="https://kaipanjian.github.io/pine-script-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/pine-playground-demo.png" alt="pine-script-js 在线回测演练场" width="460" /></a> | <a href="https://kaipanjian.github.io/wyckoff-chip-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/wyckoff-playground-demo.png" alt="wyckoff-chip-js 威科夫与筹码分布演练场" width="460" /></a> |
+| 3ms 级纯浏览器 Pine v6 编译回测 · K 线买卖点与净值对比 | 4 只真实 A 股前复权走势 · 严格因果无未来函数 + 150 档筹码峰 |
 
 </div>
 
@@ -75,7 +67,7 @@
 
 ## 交流群与赞助支持
 
-欢迎加入 **开盘见量化交流群** 一起交流 A 股量化开发、行情协议、Pine 策略回测与产品建议；如果我们的开源项目帮你省下了开发时间，也欢迎请作者喝杯咖啡 ☕，你的支持会直接加速更多底层引擎（威科夫、筹码分布、K 线训练器等）的开源发布！
+欢迎加入 **开盘见量化交流群** 一起交流 A 股量化开发、威科夫与筹码结构、Pine 策略回测与产品建议；如果我们的开源项目帮你省下了开发时间，也欢迎请作者喝杯咖啡 ☕，你的支持会直接加速更多底层引擎的开源发布！
 
 <div align="center">
 
@@ -90,7 +82,7 @@
 
 ## 如果你想直接使用完整版产品
 
-开源仓库聚焦于**可独立复用的纯算法与协议底层**（不包含实时全市场行情服务与盘中主线扫描）。  
+开源仓库聚焦于**可独立复用的纯前端量化算法与可视化组件**（不包含实时全市场行情服务与盘中主线扫描）。  
 如果你希望开箱即用完整的 A 股看盘与复盘体验，欢迎直接访问 **[开盘见官网 (kaipanjian.cn)](https://kaipanjian.cn)**：
 
 - **看盘工作台 & 主线热力**：大盘指数、主力资金、板块轮动、主线扩散与核心共振同屏对照
