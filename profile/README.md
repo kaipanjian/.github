@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 | **[`tdxproto`](https://github.com/kaipanjian/tdxproto)** | A 股免费实时行情数据源（纯 Rust） | 免 Token / 免注册直连 7709 行情，支持五档快照/K线/分时/逐笔/竞价/资金流/F10（Rust 版 `pytdx`/`mootdx`，零 `unsafe`） | ✅ 已开源 |
 | **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 免费开源 Pine Script v6 回测引擎 | 纯 JS 零依赖浏览器免登录运行、K 线买卖点渲染与 AI 写策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
-| **`wyckoff-chip-js`** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、Canvas 明暗主题渲染、150 档筹码分布计算 | 筹备中 |
+| **[`wyckoff-chip-js`](https://github.com/kaipanjian/wyckoff-chip-js)** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、Canvas 双主题叠加渲染、150 档 CYQ 筹码峰 · **[在线演练场 ↗](https://kaipanjian.github.io/wyckoff-chip-js/)** | ✅ 已开源 |
 | **`kline-blind-trainer`** | A 股 K 线双盲实战训练器 | 真实 A 股 T+1 / 涨跌停 / 分精度手续费撮合、分仓推演与净值复盘 | 规划中 |
 
 ---
@@ -61,6 +61,13 @@
 | :---: | :---: |
 | <a href="https://kaipanjian.github.io/pine-script-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/pine-playground-demo.png" alt="pine-script-js 在线回测演练场" width="460" /></a> | <a href="https://github.com/kaipanjian/tdxproto"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/tdxproto-demo.gif" alt="tdxproto 纯 Rust 实盘演示" width="460" /></a> |
 | 3ms 级纯浏览器 Pine v6 编译回测 · K 线买卖点与净值对比 | 87 项单测/属性测试全绿 · 直连 7709 拉取实时五档与 K 线 |
+
+<br/>
+
+| 📊 [`wyckoff-chip-js` 无未来函数威科夫 + 150 档筹码在线演练场（支持逐日回放验证 ↗）](https://kaipanjian.github.io/wyckoff-chip-js/) |
+| :---: |
+| <a href="https://kaipanjian.github.io/wyckoff-chip-js/"><img src="https://raw.githubusercontent.com/kaipanjian/.github/main/assets/wyckoff-playground-demo.png" alt="wyckoff-chip-js 威科夫与筹码分布演练场" width="760" /></a> |
+| 严格因果无未来函数 · 自动标注 TR / Spring / SOS / UTAD / SOW 与阶段 A–E · 右侧实时联动 150 档 CYQ 筹码峰 |
 
 </div>
 
