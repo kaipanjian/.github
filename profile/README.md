@@ -39,6 +39,7 @@
 
 | 项目 | 定位 | 核心亮点 | 状态 |
 | --- | --- | --- | --- |
+| **[`a-share-intraday-t0-m2`](https://github.com/kaipanjian/a-share-intraday-t0-m2)** | A 股 1 分钟双引擎日内做 T（T+0）模型 | M2 v7 三层 GBDT 主信号 + Classic Rule V2 纯规则融合、严格因果零未来函数、TS & Python 28/28 黄金对齐 · **[在线回放终端 ↗](https://kaipanjian.github.io/a-share-intraday-t0-m2/)** | ✅ 已开源 |
 | **[`orderflow-a-share-js`](https://github.com/kaipanjian/orderflow-a-share-js)** | A 股订单流足迹图 & 筹码可视化引擎 | 纯 JS 零依赖 HTML5 Canvas 三档缩放足迹图、分时 3 秒大单球、20 日除权前复权筹码聚合与收盘五档复盘 · **[在线演练场 ↗](https://kaipanjian.github.io/orderflow-a-share-js/)** | ✅ 已开源 |
 | **[`wyckoff-chip-js`](https://github.com/kaipanjian/wyckoff-chip-js)** | 无未来函数威科夫 + 筹码分布引擎 | 严格确认当根追加事件（零未来函数）、4 只真实 A 股前复权演示、150 档 CYQ 筹码峰 · **[在线演练场 ↗](https://kaipanjian.github.io/wyckoff-chip-js/)** | ✅ 已开源 |
 | **[`pine-script-js`](https://github.com/kaipanjian/pine-script-js)** | 免费开源 Pine Script v6 回测引擎 | 纯 JS 零依赖浏览器免登录运行、K 线买卖点渲染与 AI 写策略提示词 · **[在线演练场 ↗](https://kaipanjian.github.io/pine-script-js/)** | ✅ 已开源 |
